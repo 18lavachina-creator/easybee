@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <title>Easybee</title>
-  <!-- Kurimu's face and three bee stripes in black on bright yellow, built by Wenbo in the logo editor (2026-11-27). -->
+  <!-- Kurimu's face and three bee stripes in dark grey on bright yellow, built by Wenbo in the logo editor (2026-11-27; grey since 2026-11-28). -->
   <defs><clipPath id="square"><rect width="100" height="100" rx="25"/></clipPath></defs>
   <g clip-path="url(#square)">
     <rect width="100" height="100" fill="#ffd232"/>
-    <circle cx="23" cy="42.3" r="4.9" fill="#111114"/>
-    <circle cx="77" cy="42.3" r="4.9" fill="#111114"/>
+    <circle cx="23" cy="42.3" r="4.9" fill="#55555f"/>
+    <circle cx="77" cy="42.3" r="4.9" fill="#55555f"/>
     <ellipse cx="12" cy="49.3" rx="7.4" ry="4" fill="#ffadad"/>
     <ellipse cx="88" cy="49.3" rx="7.4" ry="4" fill="#ffadad"/>
-    <g transform="translate(50 51.7) scale(1.05)"><path d="M-8 -1.25 q4 5 8 0 q4 5 8 0" fill="none" stroke="#111114" stroke-width="2.48" stroke-linecap="round"/></g>
-    <rect y="61.05" width="100" height="12.1" fill="#111114"/>
-    <rect y="80.66" width="100" height="9.1" fill="#111114"/>
-    <rect y="95.19" width="100" height="6" fill="#111114"/>
+    <g transform="translate(50 51.7) scale(1.05)"><path d="M-8 -1.25 q4 5 8 0 q4 5 8 0" fill="none" stroke="#55555f" stroke-width="2.48" stroke-linecap="round"/></g>
+    <rect y="61.05" width="100" height="12.1" fill="#55555f"/>
+    <rect y="80.66" width="100" height="9.1" fill="#55555f"/>
+    <rect y="95.19" width="100" height="6" fill="#55555f"/>
   </g>
 </svg>
