@@ -1,5 +1,5 @@
-const OFFLINE_FILES = ["./","./apple-touch-icon.png","./assets/index-BpmuduGo.js","./assets/index-Cy9vq_k4.css","./assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2","./assets/inter-cyrillic-wght-normal-DqGufNeO.woff2","./assets/inter-greek-ext-wght-normal-DlzME5K_.woff2","./assets/inter-greek-wght-normal-CkhJZR-_.woff2","./assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2","./assets/inter-latin-wght-normal-Dx4kXJAl.woff2","./assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./icon.svg","./index.html","./manifest.webmanifest","./starter-photos/dishwasher.jpg","./starter-photos/washing-machine.jpg"]
-const OFFLINE_VERSION = 'b570b1760550'
+const OFFLINE_FILES = ["./","./apple-touch-icon.png","./assets/index-DMXKtpol.css","./assets/index-aijfj_WE.js","./assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2","./assets/inter-cyrillic-wght-normal-DqGufNeO.woff2","./assets/inter-greek-ext-wght-normal-DlzME5K_.woff2","./assets/inter-greek-wght-normal-CkhJZR-_.woff2","./assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2","./assets/inter-latin-wght-normal-Dx4kXJAl.woff2","./assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./icon.svg","./index.html","./manifest.webmanifest","./starter-photos/dishwasher.jpg","./starter-photos/washing-machine.jpg"]
+const OFFLINE_VERSION = '4dd4eb87d518'
 /**
  * Keeps a copy of Easybee on the phone, so the app opens without internet.
  *
